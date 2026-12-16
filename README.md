@@ -6,8 +6,8 @@ Proposés par **Atelier Agentik**.
 
 | Skill | À quoi il sert |
 |---|---|
-| [`facture-electronique-2027`](skills/facture-electronique-2027) | Micro-entrepreneurs et indépendants : ce qui est déjà obligatoire (réception depuis le 1er septembre 2026), ce qui change le 1er septembre 2027, ton plan d'action daté et une grille pour choisir ta plateforme agréée. |
-| [`suivi-candidatures`](skills/suivi-candidatures) | Demandeurs d'emploi : ton tableau de candidatures, les relances à envoyer aujourd'hui, les entretiens à préparer et un bilan de ce qui marche. |
+| [`facture-electronique-2027`](skills/facture-electronique-2027) | Micro-entrepreneurs et indépendants : ce qui est déjà obligatoire (réception depuis le 1er septembre 2026), ce qui change le 1er septembre 2027 flux par flux, ton plan d'action daté avec rappels dans ton agenda, et une grille pour choisir ta plateforme agréée. |
+| [`suivi-candidatures`](skills/suivi-candidatures) | Demandeurs d'emploi : ton tableau de candidatures tenu en une phrase, les relances à envoyer aujourd'hui (jours fériés exclus), un tableau de bord visuel, des rappels dans ton agenda et un bilan mensuel de tes démarches. |
 
 ## Installer en 2 minutes
 
@@ -29,6 +29,13 @@ npx skills add atelier-agentik/skills-claude-fr
 
 Ou copie simplement le dossier du skill dans `~/.claude/skills/`.
 
+## Outils gratuits en ligne
+
+- **[Simulateur micro-entreprise](https://atelier-agentik.github.io/outils/seuils-micro-entreprise.html)** : franchise de TVA, plafonds, cotisations, ACRE, ce qu'il te reste vraiment et la date à laquelle tu risques de passer un seuil.
+- **[Calcul des pénalités de retard](https://atelier-agentik.github.io/outils/penalites-retard.html)** : pénalités au bon taux semestre par semestre, indemnité de 40 € et relance prête à copier.
+
+Tout est calculé dans ton navigateur, rien n'est envoyé.
+
 ## Tu veux aller plus loin ?
 
 Ces skills font partie de packs plus complets, à petit prix :
@@ -39,6 +46,6 @@ Ces skills font partie de packs plus complets, à petit prix :
 
 ## Important
 
-Ces skills aident à s'organiser et à rédiger : ils ne remplacent pas un expert-comptable ni un conseiller. Règles à jour au 15 décembre 2026 ; vérifie toujours sur service-public.gouv.fr ou impots.gouv.fr.
+Ces skills aident à s'organiser et à rédiger : ils ne remplacent pas un expert-comptable ni un conseiller. Règles à jour au 16 décembre 2026 ; vérifie toujours sur service-public.gouv.fr ou impots.gouv.fr.
 
 Licence : [CC BY 4.0](LICENSE). Tu peux les partager et les modifier en citant Atelier Agentik.

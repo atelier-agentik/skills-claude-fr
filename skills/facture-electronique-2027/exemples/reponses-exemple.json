@@ -1,0 +1,10 @@
+{
+  "statut": "micro",
+  "regime_tva": "franchise",
+  "activite": "services",
+  "clients": {"entreprises_fr": 60, "particuliers": 35, "etranger": 5, "public": 0},
+  "factures_emises_par_mois": 10,
+  "factures_recues_par_mois": 4,
+  "outil_actuel": "word",
+  "plateforme_reception": false
+}

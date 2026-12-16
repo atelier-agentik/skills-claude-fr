@@ -8,7 +8,7 @@
       "displayName": "Skills FR (Atelier Agentik)",
       "source": "./",
       "description": "Facture électronique 2027 (micro-entreprise) et suivi des candidatures (recherche d'emploi). En français.",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": { "name": "Atelier Agentik" },
       "homepage": "https://github.com/atelier-agentik/skills-claude-fr",
       "license": "CC-BY-4.0",

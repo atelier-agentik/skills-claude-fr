@@ -1,6 +1,14 @@
 date;entreprise;poste;canal;lien;contact;statut;date_derniere_action;prochaine_action;notes
-2027-01-04;Transports Durand;Assistant administratif;site d'annonces;;;envoyee;2027-01-04;;
-2027-01-06;Clinique du Parc;Secrétaire médical;site de l'entreprise;;Mme Roux;entretien;2027-01-12;2027-01-21;entretien manager 10h
-2027-01-08;Atelier Moreau;Assistant de gestion;candidature spontanée;;M. Moreau;relancee;2027-01-20;;
-2027-01-09;Banque Sud;Chargé d'accueil;réseau;;Julie (ancienne collègue);refus;2027-01-15;;
-2027-01-15;Logistique Ouest;Gestionnaire ADV;site d'annonces;;;a_postuler;2027-01-15;;lettre à finir
+2026-12-07;Transports Durand;Assistant ADV;site d'annonces;;;refus;2026-12-18;;réponse type
+2026-12-09;Clinique du Parc;Assistant administratif;site de l'entreprise;;Mme Roux;refus;2027-01-08;;refus après entretien du 06/01
+2026-12-14;Banque Sud;Chargé d'accueil;réseau;;Julie (ancienne collègue);entretien;2027-01-12;2027-01-21;entretien manager 10h
+2026-12-16;Logistique Ouest;Gestionnaire ADV;site d'annonces;;;abandon;2027-01-04;;pas de réponse après relance
+2026-12-17;Atelier Moreau;Assistant de gestion;candidature spontanée;;M. Moreau;relancee;2027-01-05;;
+2027-01-04;Distrilux;Gestionnaire ADV;site d'annonces;https://exemple.fr/offre-adv;Mme Girard;entretien;2027-01-11;2027-01-21;entretien manager, préparer histoires STAR
+2027-01-05;Électro Rhône;Assistant commercial;réseau;;Karim (ami);offre;2027-01-14;2027-01-19;offre 30 k€, réponse avant le 19
+2027-01-06;Groupe Vitalis;Assistant ADV;site d'annonces;;;envoyee;2027-01-06;;
+2027-01-07;BatiPro;Assistant commercial;candidature spontanée;;;envoyee;2027-01-07;;
+2027-01-08;Sud Matériaux;Gestionnaire ADV;site d'annonces;;;refus;2027-01-13;;
+2027-01-11;Lumen SA;Assistant ADV;site de l'entreprise;;;envoyee;2027-01-11;;
+2027-01-12;Pharma Ouest;Assistant administratif;site d'annonces;;;envoyee;2027-01-12;;
+2027-01-13;Logistique Rhône;Gestionnaire ADV;salon;;M. Petit;a_postuler;2027-01-13;;lettre à finir
