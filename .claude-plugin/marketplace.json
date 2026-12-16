@@ -1,0 +1,19 @@
+{
+  "name": "atelier-agentik",
+  "description": "Skills Claude gratuits en français : facture électronique 2027 pour micro-entrepreneurs, suivi des candidatures pour demandeurs d'emploi.",
+  "owner": { "name": "Atelier Agentik", "url": "https://atelieragentik.gumroad.com" },
+  "plugins": [
+    {
+      "name": "skills-fr",
+      "displayName": "Skills FR (Atelier Agentik)",
+      "source": "./",
+      "description": "Facture électronique 2027 (micro-entreprise) et suivi des candidatures (recherche d'emploi). En français.",
+      "version": "1.0.0",
+      "author": { "name": "Atelier Agentik" },
+      "homepage": "https://github.com/atelier-agentik/skills-claude-fr",
+      "license": "CC-BY-4.0",
+      "category": "productivity",
+      "keywords": ["francais", "micro-entreprise", "facture-electronique", "recherche-emploi", "skills"]
+    }
+  ]
+}

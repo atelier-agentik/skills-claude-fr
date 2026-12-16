@@ -17,7 +17,17 @@ Proposés par **Atelier Agentik**.
 3. Dans Claude : **Plugins → Ajouter → Importer un plugin** (ou **Personnaliser → Skills → + → Importer un skill**), puis choisis le zip.
 4. Demande simplement : « Suis-je prêt pour la facture électronique ? » ou « Fais le point sur mes candidatures ».
 
-**Claude Code** : copie le dossier du skill dans `~/.claude/skills/`.
+**Claude Code**, en une commande :
+```
+/plugin install skills-fr --marketplace atelier-agentik/skills-claude-fr
+```
+
+**Claude Code, Cursor, Codex et autres agents** (via [skills.sh](https://skills.sh)) :
+```
+npx skills add atelier-agentik/skills-claude-fr
+```
+
+Ou copie simplement le dossier du skill dans `~/.claude/skills/`.
 
 ## Tu veux aller plus loin ?
 
